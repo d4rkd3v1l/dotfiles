@@ -24,6 +24,7 @@ brew "tlrc"
 brew "jq"
 cask "ghostty"
 cask "linearmouse"
+cask "monitorcontrol"
 
 # pdftotext (zsh pdf preview)
 brew "pkg-config"
