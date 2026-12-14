@@ -41,9 +41,9 @@ chezmoi init https://github.com/d4rkd3v1l/dotfiles.git
 chezmoi apply
 ```
 
-You'll be prompted for your **name** and **email** (used for git config). 
+You'll be prompted for your **name** and **email** (used for git config).
 Furthermore you'll be asked which steps to perform (install packages etc.)
-These questions may automatically be affirmed using `DOTFILES_FRONTEND=noninteractive`, 
+These questions may automatically be affirmed using `DOTFILES_FRONTEND=noninteractive`,
 e.g. for automation.
 
 ## Updating
@@ -58,6 +58,11 @@ brew upgrade
 
 # Debian
 sudo apt upgrade
+
+# Nix packages
+nix-channel --update
+nix-env -u '*'
+nix-collect-garbage --delete-old
 
 # Fedora
 sudo dnf upgrade
